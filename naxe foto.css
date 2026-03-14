@@ -1,9 +1,5 @@
     body {
-        background-image: url(/fotoebi/b05a99f42969768befb8debac1bcff7e.jpg);
-        background-repeat: no-repeat;
-        background-attachment: fixed;
-        background-position: center;
-        background-size: cover;
+       background-color:color pink;
     }
     #gori {
     border-style: solid;
